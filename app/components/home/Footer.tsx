@@ -16,7 +16,7 @@ export default function Footer() {
               className="h-full w-full object-cover hover:cursor-pointer"
             />
           </div>
-          <div className="flex h-10 w-20 overflow-hidden rounded-lg lg:h-10 lg:w-30">
+          {/* <div className="flex h-10 w-20 overflow-hidden rounded-lg lg:h-10 lg:w-30">
             <Image
               src="/images/zigzag (2).png"
               alt="Right arrow"
@@ -24,7 +24,7 @@ export default function Footer() {
               height={0}
               className="h-full w-full object-cover"
             />
-          </div>
+          </div> */}
           <p className="max-w-xs text-center text-xl font-bold">
             Cape Atlas simplifies and secures your IT operations, so you can
             stay focused on expanding your business.

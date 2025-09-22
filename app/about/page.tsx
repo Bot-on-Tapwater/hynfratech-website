@@ -45,7 +45,7 @@ export default function AboutUsPage() {
             {/* Right Side */}
             <div className="flex flex-col items-center gap-y-10 pb-20 text-center lg:ml-10 lg:items-start">
               {/* Squiggly Image */}
-              <div className="h-10 w-20 overflow-hidden rounded-lg md:h-20 md:w-40">
+              {/* <div className="h-10 w-20 overflow-hidden rounded-lg md:h-20 md:w-40">
                 <Image
                   src="/images/zigzag (2).png"
                   alt="CapeAtlas Logo"
@@ -53,7 +53,7 @@ export default function AboutUsPage() {
                   height={0}
                   className="h-full w-full object-cover"
                 />
-              </div>
+              </div> */}
               {/* Introductory Heading */}
               <div className="max-w-2xl text-2xl font-extrabold md:text-center md:text-5xl">
                 ABOUT US

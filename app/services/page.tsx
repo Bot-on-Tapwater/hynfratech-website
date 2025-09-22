@@ -24,7 +24,7 @@ export default function ServicesPage() {
           {/* Left side */}
           <div className="flex flex-col gap-y-10 px-10 lg:w-1/2 lg:items-start lg:pl-90">
             {/* Squiggly line image */}
-            <div className="h-10 w-20 overflow-hidden rounded-lg lg:h-20 lg:w-40">
+            {/* <div className="h-10 w-20 overflow-hidden rounded-lg lg:h-20 lg:w-40">
               <Image
                 src="/images/zigzag (2).png"
                 alt="CapeAtlas Logo"
@@ -32,7 +32,7 @@ export default function ServicesPage() {
                 height={0}
                 className="h-full w-full object-cover"
               />
-            </div>
+            </div> */}
             {/* Introductory Heading */}
             <div className="max-w-2xl text-2xl font-extrabold lg:text-start lg:text-5xl">
               OUR SERVICES

@@ -31,7 +31,7 @@ export default function HomePage() {
           <span>for Africa’s Growing Businesses</span>
         </div>
         {/* Squiggly line image */}
-        <div className="h-10 w-20 rounded-lg lg:h-15 lg:w-40">
+        {/* <div className="h-10 w-20 rounded-lg lg:h-15 lg:w-40">
           <Image
             src="/images/zigzag (2).png"
             alt="CapeAtlas Logo"
@@ -39,7 +39,7 @@ export default function HomePage() {
             height={0}
             className="h-full w-full animate-pulse object-cover"
           />
-        </div>
+        </div> */}
         {/* Introductory Statement */}
         <div className="max-w-2xl text-center text-xl font-bold lg:text-2xl">
           Let Cape Atlas handle the complexities of IT while you focus on what
