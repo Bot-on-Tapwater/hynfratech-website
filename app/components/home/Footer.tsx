@@ -4,7 +4,7 @@ import Link from 'next/link';
 export default function Footer() {
   return (
     <>
-      <div className="flex w-full flex-col items-center justify-around gap-y-20 bg-white px-10 text-[var(--primary)] lg:flex-row lg:items-start lg:py-20">
+      <div className="flex w-full flex-col items-center justify-around gap-y-20 bg-white text-[var(--primary)] lg:flex-row lg:items-start lg:py-20">
         {/* First section */}
         <div className="hidden flex-col items-center gap-y-10 lg:flex">
           <div className="h-20 w-40 overflow-hidden rounded-lg lg:h-20 lg:w-60">
@@ -118,7 +118,7 @@ export default function Footer() {
               </div>
             </Link>
             <Link href="/contact-us">
-              <button className="rounded-full bg-[var(--background)] px-10 py-3 text-white transition-all duration-1000 ease-in-out hover:scale-105 hover:cursor-pointer hover:border-2 hover:border-[var(--background)] hover:bg-white hover:text-[var(--background)]">
+              <button className="rounded-full bg-[var(--background)] py-3 text-white transition-all duration-1000 ease-in-out hover:scale-105 hover:cursor-pointer hover:border-2 hover:border-[var(--background)] hover:bg-white hover:text-[var(--background)] px-4">
                 Subscribe to our newsletter!
               </button>
             </Link>

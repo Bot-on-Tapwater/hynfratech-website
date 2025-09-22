@@ -18,7 +18,7 @@ export default function RootLayout({
         {/* Favicon */}
         <link rel="icon" href="/images/cloud.png" type="image/png" />
       </head>
-      <body>
+      <body className="bg-[var(--background)] px-2 font-sans text-[var(--foreground)] antialiased">
         {children}
         {/* TODO: Update google analytics */}
         {/* Google Analytics */}

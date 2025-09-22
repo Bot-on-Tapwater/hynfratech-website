@@ -12,15 +12,15 @@ import Link from 'next/link';
 
 export default function HomePage() {
   return (
-    <div className="relative flex min-h-screen flex-col items-center bg-[var(--background)] font-sans text-[var(--foreground)] antialiased">
-      <div className="sticky top-0 z-50 flex w-full justify-center bg-transparent py-2">
+    <div className="relative flex min-h-screen flex-col items-center">
+      <div className="sticky top-0 z-50 flex w-screen justify-center bg-transparent py-2">
         {/* Navigation Bar */}
         <NavigationBar />
       </div>
       {/* First section of Home Page */}
 
       <div
-        className="flex w-screen flex-col items-center gap-y-10 bg-contain bg-center pt-20 pb-20 lg:h-screen lg:gap-y-15"
+        className="flex w-full flex-col items-center gap-y-10 bg-contain bg-center pt-20 pb-20 lg:h-screen lg:gap-y-15"
         style={{
           backgroundImage: "url('/images/pexels-danielabsi-952670.jpg')",
         }}
@@ -57,7 +57,7 @@ export default function HomePage() {
       </div>
       {/* Second section of Home Page */}
       <div
-        className="flex min-h-screen w-screen flex-col gap-x-10 gap-y-10 bg-cover bg-center lg:flex-row lg:gap-y-25"
+        className="flex min-h-screen w-full flex-col gap-x-10 gap-y-10 bg-cover bg-center lg:flex-row lg:gap-y-25"
         style={{
           backgroundImage: "url('/images/black-370118_1280.png')",
         }}
@@ -114,7 +114,7 @@ export default function HomePage() {
 {
   /* Third section of Home Page */
 }
-<div className="mt-20 mb-20 flex flex-col gap-x-10 gap-y-10 px-5 text-center lg:flex-row">
+<div className="mt-20 mb-20 flex flex-col gap-x-10 gap-y-10 text-center lg:flex-row">
   {/* Testimonials */}
   <div className="flex w-full flex-col gap-y-4 lg:w-1/2">
     <div className="text-2xl font-extrabold text-yellow-500">Testimonials</div>
@@ -133,7 +133,7 @@ export default function HomePage() {
       </div>
 
       <div className="flex flex-col items-center gap-y-4">
-        <div className="px-10">
+        <div className="">
           Lorem ipsum dolor, sit amet consectetur adipisicing elit. Explicabo
           facilis autem vero quasi officiis sed. Corporis quam earum unde.
           Consequatur, deleniti? Labore quaerat odit recusandae temporibus quas

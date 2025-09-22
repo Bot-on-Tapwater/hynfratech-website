@@ -1,7 +1,6 @@
 'use client';
 
 // import react from "react";
-import Image from 'next/image';
 // import Link from "next/link";
 import NavigationBar from '../components/home/NavigationBar';
 import LearnMoreButton from '../components/home/LearnMoreButton';
@@ -12,7 +11,7 @@ import Footer from '../components/home/Footer';
 
 export default function ServicesPage() {
   return (
-    <div className="flex flex-col items-center gap-y-0 bg-[var(--background)] font-sans text-white antialiased">
+    <div className="flex flex-col items-center gap-y-0">
       <div className="sticky top-0 z-50 flex w-full justify-center bg-transparent py-2">
         {/* Navigation Bar */}
         <NavigationBar />
@@ -22,7 +21,7 @@ export default function ServicesPage() {
         {/* <NavigationBar /> */}
         <div className="flex w-full flex-col items-center justify-center gap-x-10 gap-y-20 pt-20 lg:flex-row lg:items-start">
           {/* Left side */}
-          <div className="flex flex-col gap-y-10 px-10 lg:w-1/2 lg:items-start lg:pl-90">
+          <div className="flex flex-col gap-y-10 lg:w-1/2 lg:items-start lg:pl-90">
             {/* Squiggly line image */}
             {/* <div className="h-10 w-20 overflow-hidden rounded-lg lg:h-20 lg:w-40">
               <Image
@@ -107,7 +106,7 @@ export default function ServicesPage() {
       </div>
       {/* Section Two */}
       <div
-        className="items:start flex w-full flex-col flex-wrap justify-center gap-y-20 bg-cover px-5 pt-20 pb-20 lg:flex-row lg:items-center"
+        className="items:start flex w-full flex-col flex-wrap justify-center gap-y-20 bg-cover pt-20 pb-20 lg:flex-row lg:items-center"
         style={{
           backgroundImage: "url('/images/black-370118_1280.png')",
         }}

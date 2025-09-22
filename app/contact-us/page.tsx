@@ -47,7 +47,7 @@ export default function ContactUsPage() {
     link.click(); /* Programmatically click the link */
   };
   return (
-    <div className="flex flex-col items-center bg-[var(--background)] text-white">
+    <div className="flex flex-col items-center">
       <div className="sticky top-0 z-50 flex w-full justify-center bg-transparent py-2">
         {/* Navigation Bar */}
         <NavigationBar />
@@ -60,7 +60,7 @@ export default function ContactUsPage() {
         }}
       >
         {/* Items below NavBar */}
-        <div className="flex w-full flex-col items-center gap-x-20 gap-y-20 pt-20 lg:flex-row lg:px-20">
+        <div className="flex w-full flex-col items-center gap-x-20 gap-y-20 pt-20 lg:flex-row">
           {/* left section */}
 
           <div className="flex flex-col items-center gap-y-10 text-white lg:w-1/2 lg:gap-y-20">
@@ -85,7 +85,7 @@ export default function ContactUsPage() {
             </div>
             {/* second card */}
             <div
-              className="relative flex min-h-80 w-80 items-start justify-center gap-x-0 rounded-3xl border-4 border-yellow-500/50 bg-white bg-cover bg-center p-2 transition-all duration-300 ease-in-out hover:-translate-y-5 hover:border-[var(--primary)] lg:w-140 lg:flex-row"
+              className="relative flex min-h-80 w-80 items-start justify-center gap-x-0 rounded-3xl border-4 border-[var(--secondary)]/50 bg-white bg-cover bg-center p-2 transition-all duration-300 ease-in-out hover:-translate-y-5 hover:border-[var(--primary)] lg:w-140 lg:flex-row"
               style={{
                 backgroundImage: "url('/images/pexels-jeshoots-234527.jpg')",
               }}
@@ -163,7 +163,7 @@ export default function ContactUsPage() {
             </div>
           </div>
           {/* right section */}
-          <div className="w-full px-10 lg:w-1/2">
+          <div className="w-full lg:w-1/2">
             {/* Form Section */}
             <form
               className="flex flex-col gap-y-5 text-white lg:w-3/4 lg:p-5"
