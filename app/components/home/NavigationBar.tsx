@@ -23,13 +23,13 @@ export default function NavigationBar() {
   }, []);
 
   return (
-    <div className="flex h-30 w-full max-w-3xl animate-none flex-row items-center justify-between rounded-full border-4 border-[var(--primary)]/50 bg-white transition-all duration-1000 ease-in-out lg:h-30">
+    <div className="flex h-30 w-full max-w-4xl animate-none flex-row items-center justify-between rounded-full border-4 border-[var(--primary)]/50 bg-white transition-all duration-1000 ease-in-out lg:h-30">
       {/* Logo */}
       <Link href="/home">
         <Image
-          src="/images/Cape Atlas Logo-1.png"
+          src="/images/logo-dark.png"
           alt="CapeAtlas Logo"
-          width={130}
+          width={250}
           height={0}
           className="ml-8 rounded-full object-cover transition-transform duration-300 hover:scale-100 hover:animate-none hover:cursor-pointer hover:rounded-full"
         />

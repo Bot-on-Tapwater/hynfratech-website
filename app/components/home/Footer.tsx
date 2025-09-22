@@ -7,16 +7,16 @@ export default function Footer() {
       <div className="flex w-full flex-col items-center justify-around gap-y-20 bg-white px-10 text-[var(--primary)] lg:flex-row lg:items-start lg:py-20">
         {/* First section */}
         <div className="hidden flex-col items-center gap-y-10 lg:flex">
-          <div className="h-20 w-40 overflow-hidden rounded-lg lg:h-20 lg:w-50">
+          <div className="h-20 w-40 overflow-hidden rounded-lg lg:h-20 lg:w-60">
             <Image
-              src="/images/Cape Atlas Logo-1.png"
+              src="/images/logo-dark.png"
               alt="CapeAtlas Logo"
               width={200}
               height={0}
               className="h-full w-full object-cover hover:cursor-pointer"
             />
           </div>
-          <div className="h-10 w-20 overflow-hidden rounded-lg lg:h-10 lg:w-30">
+          <div className="flex h-10 w-20 overflow-hidden rounded-lg lg:h-10 lg:w-30">
             <Image
               src="/images/zigzag (2).png"
               alt="Right arrow"
