@@ -23,7 +23,7 @@ export default function NavigationBar() {
   }, []);
 
   return (
-    <div className="flex h-30 w-full max-w-4xl animate-none flex-row items-center justify-between rounded-full border-4 border-[var(--primary)]/50 bg-white transition-all duration-1000 ease-in-out lg:h-30">
+    <div className="flex h-30 w-full max-w-4xl animate-none flex-row items-center justify-between rounded-full border-4 border-[var(--primary)]/50 bg-[var(--foreground)] transition-all duration-1000 ease-in-out lg:h-30">
       {/* Logo */}
       <Link href="/home">
         <Image
@@ -38,33 +38,33 @@ export default function NavigationBar() {
         {/* Navigation Buttons */}
         <div className="flex flex-row gap-x-4">
           <Link href="/home">
-            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-white uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
+            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-[var(--foreground)] uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
               Home
             </button>
           </Link>
           <Link href="/services">
-            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-white uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
+            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-[var(--foreground)] uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
               Services
             </button>
           </Link>
           <Link href="/about">
-            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-white uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
+            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-[var(--foreground)] uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
               About
             </button>
           </Link>
           <Link
-            href="https://www.linkedin.com/company/cape-atlas-limited/"
+            href="https://www.linkedin.com/company/hynfra-technologies-ltd"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-white uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
+            <button className="flex h-6 min-w-18 items-center justify-center rounded-lg bg-[var(--primary)]/100 p-2 font-bold text-[var(--foreground)] uppercase transition-colors duration-1000 ease-in-out hover:cursor-pointer hover:bg-transparent hover:text-[var(--background)]">
               News
             </button>
           </Link>
         </div>
         {/* Contact Us Button */}
         <Link href="/contact-us">
-          <button className="mr-7 ml-7 flex h-14 min-w-40 items-center justify-center rounded-full bg-[var(--primary)]/100 text-white uppercase transition-transform duration-300 hover:scale-110 hover:animate-pulse hover:cursor-pointer">
+          <button className="mr-7 ml-7 flex h-14 min-w-40 items-center justify-center rounded-full bg-[var(--primary)]/100 text-[var(--foreground)] uppercase transition-transform duration-300 hover:scale-110 hover:animate-pulse hover:cursor-pointer">
             Contact Us
           </button>
         </Link>
@@ -80,7 +80,7 @@ export default function NavigationBar() {
           onClick={() => setMenuOpen(!menuOpen)}
         />
         {menuOpen && (
-          <div className="absolute right-0 z-11 mt-2 w-40 rounded-lg border border-gray-300 bg-white text-indigo-700 shadow-lg">
+          <div className="absolute right-0 z-11 mt-2 w-40 rounded-lg border border-gray-300 bg-[var(--foreground)] text-indigo-700 shadow-lg">
             <ul className="flex flex-col text-center">
               <li className="py-2 hover:bg-gray-100">
                 <Link href="/home" className="text-[var(--background)]">

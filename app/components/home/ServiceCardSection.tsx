@@ -44,7 +44,7 @@ const ServiceCardSection: React.FC<ServiceCardSectionProps> = ({
         </div>
       </div>
       {/* Straight line */}
-      <div className="mr-10 w-full border-1 border-white/20"></div>
+      <div className="mr-10 w-full border-1 border-[var(--foreground)]/20"></div>
     </div>
   );
 };

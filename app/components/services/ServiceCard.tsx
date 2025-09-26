@@ -13,7 +13,7 @@ export default function ServiceCard({
   image,
 }: ServiceCardProps) {
   return (
-    <div className="m-10 flex flex-col items-center gap-x-5 rounded-2xl bg-white p-5 text-black transition-all duration-300 ease-in-out hover:cursor-pointer hover:shadow-lg hover:shadow-white md:flex-row">
+    <div className="m-10 flex flex-col items-center gap-x-5 rounded-2xl bg-[var(--foreground)] p-5 text-black transition-all duration-300 ease-in-out hover:cursor-pointer hover:shadow-[var(--foreground)] md:flex-row">
       <div className="w-[150px] md:w-[250px]">
         <Image
           src={image}

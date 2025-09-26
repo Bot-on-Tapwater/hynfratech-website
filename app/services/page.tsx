@@ -38,7 +38,7 @@ export default function ServicesPage() {
             </div>
             {/* Introductory Statement */}
             <div className="max-w-2xl text-start text-xl font-bold lg:text-xl">
-              Let Cape Atlas manage your IT environment with clarity and care,
+              Let Hynfra Technologies manage your IT environment with clarity and care,
               freeing you to focus on what matters.
             </div>
             <LearnMoreButton href="/contact-us" text="WORK WITH US" />
@@ -122,28 +122,28 @@ export default function ServicesPage() {
             <InfoCard
               image="/images/cooperation.png"
               title="Business-Oriented"
-              description="At Cape Atlas, our team is dedicated to understanding your objectives and supporting your people — so you can achieve results faster and more efficiently."
+              description="At Hynfra Technologies, our team is dedicated to understanding your objectives and supporting your people — so you can achieve results faster and more efficiently."
             />
             <InfoCard
               image="/images/saving.png"
               title="Excellent Price-Quality Ratio"
-              description="At Cape Atlas, we deliver enterprise-grade solutions at industry-standard rates — always working to provide the best value for your business."
+              description="At Hynfra Technologies, we deliver enterprise-grade solutions at industry-standard rates — always working to provide the best value for your business."
             />
             <InfoCard
               image="/images/customer.png"
               title="Hyper-Focused on You"
-              description="At Cape Atlas, we aim to exceed expectations every month by consistently delivering value, service, and results."
+              description="At Hynfra Technologies, we aim to exceed expectations every month by consistently delivering value, service, and results."
             />
             <InfoCard
               image="/images/instant-message.png"
               title="24/7 Support"
-              description="At Cape Atlas, we prioritize your needs with urgency. Our team aims to respond to inquiries within an hour and resolve issues within 24 hours — because your business can't afford to wait."
+              description="At Hynfra Technologies, we prioritize your needs with urgency. Our team aims to respond to inquiries within an hour and resolve issues within 24 hours — because your business can't afford to wait."
             />
           </div>
         </div>
         <div className="flex justify-center">
           <div
-            className="h-[455px] w-[350px] rounded-tl-3xl bg-cover bg-center transition-all duration-300 ease-in-out hover:-translate-y-5 hover:shadow-lg hover:shadow-white lg:h-[720px] lg:w-[550px]"
+            className="h-[455px] w-[350px] rounded-tl-3xl bg-cover bg-center transition-all duration-300 ease-in-out hover:-translate-y-5 hover:shadow-lg lg:h-[720px] lg:w-[550px]"
             style={{
               backgroundImage:
                 "url('/images/pexels-divinetechygirl-1181324.jpg')",

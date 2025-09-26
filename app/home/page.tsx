@@ -42,14 +42,14 @@ export default function HomePage() {
         </div> */}
         {/* Introductory Statement */}
         <div className="max-w-2xl text-center text-xl font-bold lg:text-2xl">
-          Let Cape Atlas handle the complexities of IT while you focus on what
+          Let Hynfra Technologies handle the complexities of IT while you focus on what
           matters most — growing your business.
         </div>
         {/* Learn More and Get in Touch Buttons */}
         <div className="flex flex-row gap-x-4 lg:gap-x-7">
           <LearnMoreButton href="/about" text="Learn More" />
           <Link href="/contact-us">
-            <button className="flex h-14 min-w-40 items-center justify-center rounded-full border-2 border-[var(--primary)] bg-[var(--primary)]/25 text-white uppercase transition-transform duration-300 hover:scale-110 hover:animate-pulse hover:cursor-pointer">
+            <button className="flex h-14 min-w-40 items-center justify-center rounded-full border-2 border-[var(--primary)] bg-[var(--primary)]/25 text-[var(--foreground)] uppercase transition-transform duration-300 hover:scale-110 hover:animate-pulse hover:cursor-pointer">
               Get in Touch
             </button>
           </Link>

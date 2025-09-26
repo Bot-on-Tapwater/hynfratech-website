@@ -38,13 +38,22 @@ export default function ContactUsPage() {
     // /* Trigger the mailto link */
     // window.location.href = `mailto:sales@capeatlas.com?subject=${subject}&body=${body}`;
     /* Create a mailto link */
-    const mailtoLink = `mailto:sales@capeatlas.com?subject=${subject}&body=${body}`;
+    const mailtoLink = `mailto:sales@hynfratech.com?subject=${subject}&body=${body}`;
 
     /* Create an invisible <a> element */
     const link = document.createElement('a');
     link.href = mailtoLink;
     link.target = `_blank`; /* Open in a new tab */
     link.click(); /* Programmatically click the link */
+
+    // Clear the form after submission
+    setFormData({
+      fullName: '',
+      phone: '',
+      company: '',
+      email: '',
+      help: '',
+    });
   };
   return (
     <div className="flex flex-col items-center">
@@ -63,10 +72,10 @@ export default function ContactUsPage() {
         <div className="flex w-full flex-col items-center gap-x-20 gap-y-20 pt-20 lg:flex-row">
           {/* left section */}
 
-          <div className="flex flex-col items-center gap-y-10 text-white lg:w-1/2 lg:gap-y-20">
+          <div className="flex flex-col items-center gap-y-10 text-[var(--foreground)] lg:w-1/2 lg:gap-y-20">
             {/* first card */}
             <div
-              className="relative flex h-48 w-80 flex-col items-center justify-center gap-y-5 rounded-lg bg-cover bg-center p-2 transition-all duration-300 ease-in-out hover:-translate-y-5 hover:shadow-lg hover:shadow-white lg:w-140"
+              className="relative flex h-48 w-80 flex-col items-center justify-center gap-y-5 rounded-lg bg-cover bg-center p-2 transition-all duration-300 ease-in-out hover:-translate-y-5 hover:shadow-[var(--foreground)] lg:w-140"
               style={{
                 backgroundImage:
                   "url('/images/pexels-divinetechygirl-1181359.jpg')",
@@ -85,13 +94,13 @@ export default function ContactUsPage() {
             </div>
             {/* second card */}
             <div
-              className="relative flex min-h-80 w-80 items-start justify-center gap-x-0 rounded-3xl border-4 border-[var(--secondary)]/50 bg-white bg-cover bg-center p-2 transition-all duration-300 ease-in-out hover:-translate-y-5 hover:border-[var(--primary)] lg:w-140 lg:flex-row"
+              className="relative flex min-h-80 w-80 items-start justify-center gap-x-0 rounded-3xl border-4 border-[var(--secondary)]/50 bg-[var(--foreground)] bg-cover bg-center p-2 transition-all duration-300 ease-in-out hover:-translate-y-5 hover:border-[var(--primary)] lg:w-140 lg:flex-row"
               style={{
                 backgroundImage: "url('/images/pexels-jeshoots-234527.jpg')",
               }}
             >
               {/* Black Tint */}
-              <div className="absolute inset-0 rounded-lg bg-[var(--background)]/50 lg:bg-white/10"></div>
+              <div className="absolute inset-0 rounded-lg bg-[var(--background)]/50 lg:bg-[var(--foreground)]/10"></div>
               {/* Content */}
               <div className="z-10 flex flex-col items-start justify-center gap-x-15 gap-y-10 p-5 lg:flex-row">
                 {/* Contact Information */}
@@ -99,7 +108,7 @@ export default function ContactUsPage() {
                   <p className="mb-5 text-2xl font-bold">Contact Information</p>
                   <div className="flex flex-col flex-wrap items-start gap-y-2.5 font-medium lg:ml-4">
                     <Link
-                      href="https://wa.me/254735630665"
+                      href="https://wa.me/254703078000"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="transition-all duration-1000 ease-in-out hover:underline"
@@ -111,11 +120,11 @@ export default function ContactUsPage() {
                           width={30}
                           height={0}
                         />
-                        <p>+254735630665</p>
+                        <p>+254 703 078 000</p>
                       </div>
                     </Link>
                     <Link
-                      href="mailto:sales@capeatlas.com"
+                      href="mailto:sales@hynfratech.com"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="transition-all duration-1000 ease-in-out hover:underline"
@@ -127,11 +136,11 @@ export default function ContactUsPage() {
                           width={30}
                           height={0}
                         />
-                        <p>sales@capeatlas.com</p>
+                        <p>sales@hynfratech.com</p>
                       </div>
                     </Link>
                     <Link
-                      href="https://www.linkedin.com/company/cape-atlas-limited/"
+                      href="https://www.linkedin.com/company/hynfra-technologies-ltd/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="transition-all duration-1000 ease-in-out hover:underline"
@@ -143,7 +152,7 @@ export default function ContactUsPage() {
                           width={30}
                           height={0}
                         />
-                        <p>cape-atlas-limited</p>
+                        <p>Hynfra Technologies Ltd</p>
                       </div>
                     </Link>
                   </div>
@@ -166,14 +175,14 @@ export default function ContactUsPage() {
           <div className="w-full lg:w-1/2">
             {/* Form Section */}
             <form
-              className="flex flex-col gap-y-5 text-white lg:w-3/4 lg:p-5"
+              className="flex flex-col gap-y-5 text-[var(--foreground)] lg:w-3/4 lg:p-5"
               onSubmit={handleSubmit}
             >
               {/* Full Name */}
               <div className="flex flex-col gap-y-2">
                 <label htmlFor="fullName">Full Name</label>
                 <input
-                  className="rounded-sm bg-white/20 p-1"
+                  className="rounded-sm bg-[var(--foreground)]/20 p-1"
                   type="text"
                   id="fullName"
                   name="fullName"
@@ -188,7 +197,7 @@ export default function ContactUsPage() {
               <div className="flex flex-col gap-y-2">
                 <label htmlFor="phone">Phone</label>
                 <input
-                  className="rounded-sm bg-white/20 p-1"
+                  className="rounded-sm bg-[var(--foreground)]/20 p-1"
                   type="tel"
                   id="phone"
                   name="phone"
@@ -203,7 +212,7 @@ export default function ContactUsPage() {
               <div className="flex flex-col gap-y-2">
                 <label htmlFor="company">Company</label>
                 <input
-                  className="rounded-sm bg-white/20 p-1"
+                  className="rounded-sm bg-[var(--foreground)]/20 p-1"
                   type="text"
                   id="company"
                   name="company"
@@ -217,7 +226,7 @@ export default function ContactUsPage() {
               <div className="flex flex-col gap-y-2">
                 <label htmlFor="email">Email</label>
                 <input
-                  className="rounded-sm bg-white/20 p-1"
+                  className="rounded-sm bg-[var(--foreground)]/20 p-1"
                   type="email"
                   id="email"
                   name="email"
@@ -232,7 +241,7 @@ export default function ContactUsPage() {
               <div className="flex flex-col gap-y-2">
                 <label htmlFor="help">How can we help?</label>
                 <textarea
-                  className="rounded-sm bg-white/20 p-1"
+                  className="rounded-sm bg-[var(--foreground)]/20 p-1"
                   id="help"
                   name="help"
                   rows={4}
@@ -244,7 +253,7 @@ export default function ContactUsPage() {
 
               {/* Submit Button */}
               <button
-                className="rounded-2xl border-2 border-white bg-[var(--background)] p-2 font-extrabold hover:bg-white hover:text-[var(--background)]"
+                className="rounded-2xl border-2 border-[var(--foreground)] bg-[var(--background)] p-2 font-extrabold hover:bg-[var(--foreground)] hover:text-[var(--background)] cursor-pointer"
                 type="submit"
               >
                 Submit

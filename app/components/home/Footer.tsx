@@ -4,7 +4,7 @@ import Link from 'next/link';
 export default function Footer() {
   return (
     <>
-      <div className="flex w-full flex-col items-center justify-around gap-y-20 bg-white text-[var(--primary)] lg:flex-row lg:items-start lg:py-20">
+      <div className="flex w-full flex-col items-center justify-around gap-y-20 bg-[var(--foreground)] text-[var(--primary)] lg:flex-row lg:items-start lg:py-20">
         {/* First section */}
         <div className="hidden flex-col items-center gap-y-10 lg:flex">
           <div className="h-20 w-40 overflow-hidden rounded-lg lg:h-20 lg:w-60">
@@ -26,8 +26,7 @@ export default function Footer() {
             />
           </div> */}
           <p className="max-w-xs text-center text-xl font-bold">
-            Cape Atlas simplifies and secures your IT operations, so you can
-            stay focused on expanding your business.
+            We make your tech work for you not the other way around.
           </p>
         </div>
         {/* Second section */}
@@ -70,7 +69,7 @@ export default function Footer() {
           <p className="mb-5 text-2xl font-bold">Contact Information</p>
           <div className="flex flex-col flex-wrap items-start gap-y-2.5 font-medium lg:ml-4">
             <Link
-              href="https://wa.me/254735630665"
+              href="https://wa.me/254703078000"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-all duration-1000 ease-in-out hover:underline"
@@ -82,11 +81,11 @@ export default function Footer() {
                   width={30}
                   height={0}
                 />
-                <p>+254735630665</p>
+                <p>+254 703 078 000</p>
               </div>
             </Link>
             <Link
-              href="mailto:capeatlas24@gmail.com"
+              href="mailto:sales@hynfratech.com"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-all duration-1000 ease-in-out hover:underline"
@@ -98,11 +97,11 @@ export default function Footer() {
                   width={30}
                   height={0}
                 />
-                <p>capeatlas24@gmail.com</p>
+                <p>sales@hynfratech.com</p>
               </div>
             </Link>
             <Link
-              href="https://www.linkedin.com/company/cape-atlas-limited/"
+              href="https://www.linkedin.com/company/hynfra-technologies-ltd/"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-all duration-1000 ease-in-out hover:underline"
@@ -114,11 +113,11 @@ export default function Footer() {
                   width={30}
                   height={0}
                 />
-                <p>cape-atlas-limited</p>
+                <p>Hynfra Technologies Ltd</p>
               </div>
             </Link>
             <Link href="/contact-us">
-              <button className="rounded-full bg-[var(--background)] py-3 text-white transition-all duration-1000 ease-in-out hover:scale-105 hover:cursor-pointer hover:border-2 hover:border-[var(--background)] hover:bg-white hover:text-[var(--background)] px-4">
+              <button className="rounded-full bg-[var(--background)] px-4 py-3 text-[var(--foreground)] transition-all duration-1000 ease-in-out hover:scale-105 hover:cursor-pointer hover:border-2 hover:border-[var(--background)] hover:bg-[var(--foreground)] hover:text-[var(--background)]">
                 Subscribe to our newsletter!
               </button>
             </Link>
@@ -127,7 +126,7 @@ export default function Footer() {
       </div>
       <div className="flex h-12 w-full items-center justify-center bg-[var(--primary)]/100 font-extrabold">
         <span className="animate-bounce">
-          © Cape Atlas 2025. All Rights Reserved.
+          © Hynfra Technologies 2025. All Rights Reserved.
         </span>
       </div>
     </>
